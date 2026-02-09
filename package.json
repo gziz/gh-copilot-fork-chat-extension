@@ -1,0 +1,32 @@
+{
+  "name": "fork-chat",
+  "displayName": "Fork Chat",
+  "description": "Fork a VS Code chat conversation from any message",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.96.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "fork-chat.forkFromHere",
+        "title": "Fork Conversation from Here",
+        "category": "Chat"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.2",
+    "@types/vscode": "^1.96.0",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,8 +1,18 @@
 {
   "name": "fork-chat",
-  "displayName": "Fork Chat",
+  "displayName": "GitHub Copilot Fork Chat",
   "description": "Fork a VS Code chat conversation from any message",
-  "version": "0.0.1",
+  "version": "0.0.2",
+  "publisher": "gziz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gziz/gh-copilot-fork-chat-extension"
+  },
+  "homepage": "https://github.com/gziz/gh-copilot-fork-chat-extension#readme",
+  "bugs": {
+    "url": "https://github.com/gziz/gh-copilot-fork-chat-extension/issues"
+  },
   "engines": {
     "vscode": "^1.96.0"
   },

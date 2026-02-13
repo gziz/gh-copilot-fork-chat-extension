@@ -2,7 +2,10 @@
 
 Fork any GitHub Copilot conversation at any point to branch off into a new direction without polluting the original thread.
 
-> Don't want to install the extension? The entire implementation is [a single file under 100 lines](src/extension.ts) — feel free to just read the source.
+> Don't want to install an extension from a random guy on the internet? The entire implementation is [a single file under 100 lines](src/extension.ts) — feel free to grab the source.
+
+https://github.com/user-attachments/assets/7d4da45e-4804-476b-8a7d-97a7a08445d1
+
 
 ## Why
 
